@@ -320,7 +320,7 @@
           data-testid="lang-progress"
           x="248.99999999999997"
           y="0"
-          width="10.98"
+          width="11.02"
           height="8"
           fill="#C1F12E"
         />
@@ -464,7 +464,7 @@
     <g class="stagger" style="animation-delay: 1800ms">
       <circle cx="5" cy="6" r="5" fill="#C1F12E" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Batchfile 0.39%
+        Batchfile 0.41%
       </text>
     </g>
   </g></g>
